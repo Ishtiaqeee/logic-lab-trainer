@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use or mention this software, please cite it as below."
+title: "Logic Lab Trainer: a virtual digital-logic trainer board for DLD lab practice"
+type: software
+authors:
+  - given-names: Ishtiaq
+    family-names: Ahmed
+    affiliation: "Department of Electrical and Electronic Engineering, Metropolitan University, Sylhet, Bangladesh"
+version: "1.0.1"
+date-released: "2026-12-03"
+url: "https://ishtiaqeee.github.io/logic-lab-trainer/"
+repository-code: "https://github.com/Ishtiaqeee/logic-lab-trainer"
+license-url: "https://github.com/Ishtiaqeee/logic-lab-trainer/blob/main/LICENSE"
+keywords:
+  - digital logic design
+  - logic simulator
+  - breadboard
+  - 74xx
+  - engineering education
+abstract: >-
+  A browser-based virtual trainer board for Digital Logic Design laboratories:
+  breadboard, 74xx ICs with datasheet pinouts, data switches, LEDs, pulse switches,
+  clock and logic probe, with automatic truth-table checking. Online and offline editions.
+preferred-citation:
+  type: software
+  title: "Logic Lab Trainer: a virtual digital-logic trainer board for DLD lab practice"
+  authors:
+    - given-names: Ishtiaq
+      family-names: Ahmed
+      affiliation: "Department of Electrical and Electronic Engineering, Metropolitan University, Sylhet, Bangladesh"
+  version: "1.0.1"
+  year: 2026
+  url: "https://ishtiaqeee.github.io/logic-lab-trainer/"
